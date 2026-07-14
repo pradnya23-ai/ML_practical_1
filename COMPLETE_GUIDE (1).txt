@@ -1,0 +1,15 @@
+PRACTICAL 1: INTRODUCTION TO PYTHON & ML
+
+OBJECTIVE:
+Set up the ML environment and implement basic Python operations.
+
+THEORY CONCEPT:
+Machine Learning requires specific libraries. NumPy is used for numerical calculations, and Pandas is used for handling structured data (tables).
+
+CODE LOGIC:
+1. Import Libraries: NumPy, Pandas.
+2. Create Data Structures: Lists, Arrays, DataFrames.
+3. Basic Operations: Slicing, Indexing, and Math operations.
+
+OUTPUT ANALYSIS:
+Demonstrates the ability to manipulate data structures which is the foundation of ML.
